@@ -1,0 +1,85 @@
+{
+  "club": "Backyard Astronomy Club",
+  "date": "2026-12-18",
+  "members": [
+    {
+      "name": "Ana",
+      "role": "host"
+    },
+    {
+      "name": "Beto",
+      "role": "scope lead"
+    },
+    {
+      "name": "Cida",
+      "role": "newcomer buddy"
+    },
+    {
+      "name": "Davi",
+      "role": "photographer"
+    },
+    {
+      "name": "Elisa",
+      "role": "snacks"
+    }
+  ],
+  "scopes": [
+    {
+      "name": "Dobson 200",
+      "aperture_mm": 200,
+      "owner": "Beto"
+    },
+    {
+      "name": "Refractor 90",
+      "aperture_mm": 90,
+      "owner": "Ana"
+    },
+    {
+      "name": "Newton 150",
+      "aperture_mm": 150,
+      "owner": "Davi"
+    },
+    {
+      "name": "Binoculars 50",
+      "aperture_mm": 50,
+      "owner": "Cida"
+    }
+  ],
+  "targets": [
+    {
+      "name": "Jupiter",
+      "magnitude": -2.2,
+      "altitude_deg": 55,
+      "best_time": "20:30",
+      "minutes": 20
+    },
+    {
+      "name": "M42 Orion Nebula",
+      "magnitude": 4.0,
+      "altitude_deg": 48,
+      "best_time": "21:15",
+      "minutes": 25
+    },
+    {
+      "name": "M31 Andromeda",
+      "magnitude": 3.4,
+      "altitude_deg": 62,
+      "best_time": "20:45",
+      "minutes": 20
+    },
+    {
+      "name": "M13 Hercules Cluster",
+      "magnitude": 5.8,
+      "altitude_deg": 35,
+      "best_time": "22:00",
+      "minutes": 15
+    },
+    {
+      "name": "Double Cluster",
+      "magnitude": 5.3,
+      "altitude_deg": 70,
+      "best_time": "21:40",
+      "minutes": 15
+    }
+  ]
+}
