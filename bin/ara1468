@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$DIR/bin/.ara1468-bin"
+if [ ! -x "$BIN" ]; then (cd "$DIR" && go build -o bin/.ara1468-bin .); fi
+exec "$BIN" "$@"
